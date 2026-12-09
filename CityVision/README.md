@@ -83,3 +83,48 @@ CityVision/
 ├── 📁 06_Reports/              # Data Quality Reports, Forecast evaluations, Final Documentation
 ├── 📊 CityVision_Presentation.pptx
 └── 📄 README.md
+
+---
+📖 For full technical documentation, see
+[`01_Project_Management/Project_Documentation.md`](01_Project_Management/Project_Documentation.md)
+
+## 📅 6-Week Execution Roadmap
+
+| Week | Phase | Focus Area & Key Deliverables |
+| :---: | :--- | :--- |
+| **Week 1** | **Planning & Discovery** | Project Charter, Dataset Inventory, KPI Mapping |
+| **Week 2** | **Cleaning & Integration** | SQL ETL Scripts, Data Standardization & Quality Report |
+| **Week 3** | **EDA & Data Modeling** | Jupyter Analytics Notebooks, Star Schema Architecture |
+| **Week 4** | **Power BI Development** | Dynamic DAX Metrics, Geospatial Maps & Dashboard MVP |
+| **Week 5** | **Forecasting & Insights** | Time-Series Analytics, Evaluation Report & Policy Brief |
+| **Week 6** | **Testing & Delivery** | SQL vs Power BI QA, Final Technical Documentation & Presentation |
+
+---
+
+## 👥 The CityVision Team
+
+| Member | Role |
+| :--- | :--- |
+| **آلاء أيمن رمضان الصعيدي** | Team Leader & Project Coordinator |
+| **نيرة أبو الفتوح عبد المحسن سالم** | Data Sources & Data Quality |
+| **شهد سليمان العمروسي** | Python Data Analyst |
+| **مروة ناصر عبد الرحمن سويلم** | Power BI Developer |
+| **ضياء محمد إبراهيم السيد** | Forecasting, QA & Reporting |
+
+---
+
+## 🚫 Out of Scope
+
+To maintain project rigor within the 6-week timeframe, the following are explicitly out of scope:
+- Live physical traffic signal actuation or IoT hardware deployment.
+- Production real-time streaming pipelines (e.g., Kafka / Flink).
+- End-user mobile app development.
+
+---
+
+## 📈 Success & Performance Metrics
+
+- **Data Integrity:** Completeness ≥ 95%, Duplicate records ≤ 1%.
+- **Dashboard Performance:** Full page load time ≤ 5 seconds, 100% accuracy on tested DAX aggregations.
+- **Forecasting Precision:** Model performance benchmarked and superior to naive baselines via MAE, RMSE, and MAPE.
+- **Actionability:** All operational insights directly mapped to verified quantitative findings.
