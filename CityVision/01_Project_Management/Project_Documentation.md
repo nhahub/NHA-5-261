@@ -6,7 +6,7 @@
 
 **Planned Duration:** 6 weeks
 
-**Team Size:** 6 members
+**Team Size:** 5 members
 
 **Team Leader:** آلاء أيمن رمضان إسماعيل
 
@@ -16,16 +16,15 @@
 
 ## 1.1 Project Overview
 
-**CityVision** is a Smart City Intelligence & Analytics Platform designed to integrate, analyze, and visualize urban data from multiple sectors in one unified analytical environment.
+**CityVision** is a Smart City Intelligence & Analytics Platform designed to integrate, analyze, and visualize urban data from multiple sectors in one unified analytical environment across **5 Egyptian Governorates** (Cairo, Alexandria, Gharbia (Tanta), Suez, and Luxor).
 
-The platform focuses on six main domains:
+The platform focuses on five core urban datasets and domains:
 
-- Traffic
-- Accidents
-- Weather
-- Air Quality
-- Transportation
-- Energy
+- Traffic & Public Transit
+- Accidents & Vehicles
+- Weather & Environment
+- Energy & Sustainability
+- Geography & Population
 
 Using SQL and Python, the project performs data cleaning, transformation, integration, and exploratory analysis. Power BI is used to develop interactive dashboards that monitor key performance indicators, identify trends, compare locations, and highlight potential urban challenges.
 
@@ -41,9 +40,9 @@ Without a unified analytical view, it is challenging to identify priority areas,
 
 ## 1.3 Project Objectives
 
-1. Collect and prepare data related to the six selected urban domains.
+1. Collect and prepare data related to the five selected urban domains (2021–2026).
 2. Clean data and handle missing values, duplicates, and inconsistent formats using SQL and Python.
-3. Integrate compatible datasets into a unified analytical model.
+3. Integrate compatible datasets into a unified Star-Schema analytical model.
 4. Perform Exploratory Data Analysis (EDA) to identify trends, patterns, and relationships.
 5. Develop interactive Power BI dashboards to monitor KPIs and analyze temporal and geographic differences.
 6. Build a forecasting model for at least one suitable indicator, if sufficient historical data is available.
@@ -54,10 +53,10 @@ Without a unified analytical view, it is challenging to identify priority areas,
 
 ### In Scope
 
-- Collecting datasets from open or reliable sources.
-- Analyzing Traffic, Accidents, Weather, Air Quality, Transportation, and Energy.
+- Collecting datasets from open or reliable sources across 5 Egyptian governorates.
+- Analyzing Traffic & Transit, Accidents & Vehicles, Weather & Environment, Energy & Sustainability, and Geography & Population.
 - Data Cleaning, Transformation, and Integration.
-- SQL Queries, Python Analysis, and Data Modeling.
+- SQL Queries, Python Analysis, and Star-Schema Data Modeling.
 - KPI Development and Interactive Power BI Dashboards.
 - Maps, Charts, Trends, and Cross-Domain Analysis.
 - Forecasting selected indicators and evaluating model performance.
@@ -132,23 +131,21 @@ The proposed duration is **6 weeks**. The plan assumes that the team uses existi
 
 ## 3.1 Team Members
 
-1. نيرة أبو الفتوح عبد المحسن سالم
-2. آلاء أيمن رمضان إسماعيل — Team Leader
-3. عبد الرحمن محمد عبد العظيم قناوي
-4. شهد سليمان العمروسي
-5. مروة ناصر عبد الرحمن سويلم
-6. ضياء محمد إبراهيم السيد
+1. آلاء أيمن رمضان إسماعيل — Team Leader
+2. نيرة أبو الفتوح عبد المحسن سالم
+3. شهد سليمان العمروسي
+4. مروة ناصر عبد الرحمن سويلم
+5. ضياء محمد إبراهيم السيد
 
 ## 3.2 Responsibility Assignment
 
 | Team Member | Primary Role | Main Responsibilities |
 |---|---|---|
-| آلاء أيمن رمضان إسماعيل | Team Leader & Project Coordinator | Coordinate the team, monitor deadlines and risks, facilitate decisions, review deliverables, and coordinate the final presentation. |
+| آلاء أيمن رمضان إسماعيل | Team Leader & Project Coordinator | Coordinate the team, monitor deadlines and risks, oversee SQL Star-Schema integration, review deliverables, and coordinate the final presentation. |
 | نيرة أبو الفتوح عبد المحسن سالم | Data Sources & Data Quality | Find and document datasets, inspect source quality, define data dictionaries, identify missing values and duplicates, and maintain data-quality checks. |
-| عبد الرحمن محمد عبد العظيم قناوي | SQL Developer & Data Integration | Develop SQL cleaning and integration scripts, define table structures and keys, document joins, and validate integration results. |
 | شهد سليمان العمروسي | Python Data Analyst | Perform data preparation and EDA using Pandas and NumPy, analyze trends and relationships, and document analytical findings. |
 | مروة ناصر عبد الرحمن سويلم | Power BI Developer | Build the semantic model, DAX measures, KPI cards, charts, maps, filters, and dashboard pages; validate displayed metrics. |
-| ضياء محمد إبراهيم السيد | Forecasting, QA & Reporting | Develop and evaluate a baseline forecast when appropriate, support cross-checking of results, document limitations, and help prepare the final analytical report and presentation. |
+| ضياء محمد إبراهيم السيد | Forecasting, QA & Reporting | Develop and evaluate a baseline forecast when appropriate, support SQL/BI cross-checking of results, document limitations, and help prepare the final analytical report and presentation. |
 
 ### Shared Responsibilities
 
