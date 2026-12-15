@@ -80,10 +80,13 @@
 
 ## 📂 Quick Access
 
-- 📄 **Full Documentation:** [`01_Project_Management`](CityVision/01_Project_Management/)
-- 🗄️ **SQL Scripts:** [`03_SQL/`](CityVision/03_SQL)
-- 🐍 **Python Analytics:** [`04_Python/`](CityVision/04_Python)
-- 📊 **Power BI Reports:** [`05_PowerBI/`](CityVision/05_PowerBI)
+- 📄 **Full Documentation:** [`01_Project_Management/`](CityVision/01_Project_Management/)
+- 📂 **Datasets & Raw Files:** [`02_Data/`](CityVision/02_Data/)
+- 🗄️ **SQL Scripts:** [`03_SQL/`](CityVision/03_SQL/)
+- 🐍 **Python Analytics:** [`04_Python/`](CityVision/04_Python/)
+- 📊 **Power BI Reports:** [`05_PowerBI/`](CityVision/05_PowerBI/)
+- 🎨 **Infographics & Visuals:** [`06-Infograpgh/`](CityVision/06-Infograpgh/)
+- 📽️ **Project Presentation:** [`City-Vision.pptx`](CityVision/City-Vision.pptx)
 
 ---
 
