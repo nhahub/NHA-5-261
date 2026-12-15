@@ -80,10 +80,10 @@
 
 ## 📂 Quick Access
 
-- 📄 **Full Documentation:** [`01_Project_Management/Project_Documentation.md`](01_Project_Management/Project_Documentation.md)
-- 🗄️ **SQL Scripts:** [`03_SQL/`](./03_SQL)
-- 🐍 **Python Analytics:** [`04_Python/`](./04_Python)
-- 📊 **Power BI Reports:** [`05_PowerBI/`](./05_PowerBI)
+- 📄 **Full Documentation:** [`01_Project_Management`](CityVision/01_Project_Management/)
+- 🗄️ **SQL Scripts:** [`03_SQL/`](CityVision/03_SQL)
+- 🐍 **Python Analytics:** [`04_Python/`](CityVision/04_Python)
+- 📊 **Power BI Reports:** [`05_PowerBI/`](CityVision/05_PowerBI)
 
 ---
 
