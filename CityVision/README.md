@@ -80,7 +80,7 @@ CityVision/
 ├── 📁 03_SQL/                  # ETL scripts, cleaning queries, KPI views
 ├── 📁 04_Python/               # Processing, EDA notebooks, time-series forecasting
 ├── 📁 05_PowerBI/              # Interactive dashboard files (.pbix)
-├── 📁 06_Reports/              # Data Quality Reports, Forecast evaluations, Final Documentation
+├── 📁 06_Infograph/              # Data Quality Reports, Forecast evaluations, Final Documentation
 ├── 📊 CityVision_Presentation.pptx
 └── 📄 README.md
 
