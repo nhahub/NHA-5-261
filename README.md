@@ -86,7 +86,7 @@
 - 🐍 **Python Analytics:** [`04_Python/`](CityVision/04_Python/)
 - 📊 **Power BI Reports:** [`05_PowerBI/`](CityVision/05_PowerBI/)
 - 🎨 **Infographics & Visuals:** [`06-Infograpgh/`](CityVision/06-Infograpgh/)
-- 📽️ **Project Presentation:** [`City-Vision.pptx`](CityVision/07_Presentation.pptx)
+- 📽️ **Project Presentation:** [`07_Presentation`](CityVision/07_Presentation)
 
 ---
 
